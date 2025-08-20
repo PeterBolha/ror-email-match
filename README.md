@@ -1,0 +1,1 @@
+Example readme file for the ROR email search test package

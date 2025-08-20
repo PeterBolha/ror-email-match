@@ -1,5 +1,5 @@
 import tldextract
-from ror_email_match.clients.dns_analyzer import DNSAnalyzer
+from ror_email_match_pckg_test.clients.dns_analyzer import DNSAnalyzer
 
 """
       |   

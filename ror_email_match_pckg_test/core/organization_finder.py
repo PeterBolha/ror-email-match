@@ -1,8 +1,8 @@
-from ror_email_match.clients.dns_analyzer import DNSAnalyzer
-from ror_email_match.clients.ror_client import RORClient
-from ror_email_match.clients.crossref_client import CrossrefClient
-from ror_email_match.scoring.match_scorer import MatchScorer
-from ror_email_match.output.output_formatter import OutputFormatter
+from ror_email_match_pckg_test.clients.dns_analyzer import DNSAnalyzer
+from ror_email_match_pckg_test.clients.ror_client import RORClient
+from ror_email_match_pckg_test.clients.crossref_client import CrossrefClient
+from ror_email_match_pckg_test.scoring.match_scorer import MatchScorer
+from ror_email_match_pckg_test.output.output_formatter import OutputFormatter
 
 
 """
